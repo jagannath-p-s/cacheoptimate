@@ -1,0 +1,17 @@
+# CacheOptimate - TinyML System Performance Optimizer
+# Install with: pip install -r requirements.txt
+
+# --- Serial Communication ---
+pyserial>=3.5                # USB serial communication with ESP32
+
+# --- System Metrics ---
+psutil>=5.9.0                # Cross-platform system monitoring (CPU, memory, disk)
+
+# --- Machine Learning ---
+tensorflow>=2.15.0           # Model training and TFLite conversion
+scikit-learn>=1.3.0          # Data preprocessing, train/test splitting, metrics
+numpy>=1.24.0                # Numerical operations
+pandas>=2.0.0                # Data loading and manipulation (CSV handling)
+
+# --- Visualization (optional, for training analysis) ---
+matplotlib>=3.7.0            # Plot training curves and benchmark results

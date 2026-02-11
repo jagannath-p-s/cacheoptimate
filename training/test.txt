@@ -1,0 +1,3 @@
+cd ~/Desktop/cacheoptimate
+arduino-cli upload --fqbn esp32:esp32:esp32 --port /dev/ttyUSB0 firmware/step1_hello_esp32/
+python3 host/verify_esp32.py

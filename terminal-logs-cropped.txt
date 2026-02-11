@@ -1,0 +1,900 @@
+[  10 samples] CPU: 39°C (1%/2%/0%/3%) MEM: 30% IO: R=0 W=0 KB/s [111s left]
+  [  20 samples] CPU: 38°C (4%/0%/1%/5%) MEM: 30% IO: R=0 W=0 KB/s [101s left]
+  [  30 samples] CPU: 38°C (2%/2%/0%/3%) MEM: 30% IO: R=0 W=103 KB/s [91s left]
+  [  40 samples] CPU: 39°C (20%/8%/12%/10%) MEM: 30% IO: R=0 W=0 KB/s [81s left]
+  [  50 samples] CPU: 38°C (8%/7%/4%/11%) MEM: 30% IO: R=0 W=0 KB/s [71s left]
+  [  60 samples] CPU: 41°C (18%/31%/22%/26%) MEM: 30% IO: R=0 W=68 KB/s [61s left]
+^C
+  Collection stopped by user.
+
+  Done! Collected 65 samples in 65.0s
+  Saved to: /home/linux/Desktop/cacheoptimate/data/idle_20260208_115458.csv
+  File size: 8.0 KB
+                                                                                        
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ python3 host/collect_metrics.py --duration 120 --label web_browsing
+=======================================================
+  CacheOptimate - System Metrics Collector
+=======================================================
+  Label:      web_browsing
+  Duration:   120s
+  Interval:   1.0s
+  Samples:    ~120
+  Output:     /home/linux/Desktop/cacheoptimate/data/web_browsing_20260208_115623.csv
+=======================================================
+
+Collecting... (Ctrl+C to stop early)
+
+  [  10 samples] CPU: 38°C (4%/5%/2%/3%) MEM: 30% IO: R=0 W=0 KB/s [111s left]
+  [  20 samples] CPU: 54°C (22%/16%/26%/21%) MEM: 37% IO: R=2338 W=235 KB/s [101s left]
+  [  30 samples] CPU: 47°C (53%/56%/53%/47%) MEM: 40% IO: R=440 W=4 KB/s [91s left]
+  [  40 samples] CPU: 55°C (44%/52%/39%/40%) MEM: 41% IO: R=729 W=780 KB/s [81s left]
+  [  50 samples] CPU: 50°C (12%/9%/23%/11%) MEM: 41% IO: R=0 W=0 KB/s [71s left]
+  [  60 samples] CPU: 51°C (25%/21%/24%/23%) MEM: 44% IO: R=16 W=0 KB/s [61s left]
+  [  70 samples] CPU: 46°C (24%/26%/22%/26%) MEM: 46% IO: R=32 W=335 KB/s [51s left]
+^C
+  Collection stopped by user.
+
+  Done! Collected 79 samples in 79.1s
+  Saved to: /home/linux/Desktop/cacheoptimate/data/web_browsing_20260208_115623.csv
+  File size: 11.0 KB
+                                                                                        
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ python3 host/collect_metrics.py --duration 120 --label compilation
+=======================================================
+  CacheOptimate - System Metrics Collector
+=======================================================
+  Label:      compilation
+  Duration:   120s
+  Interval:   1.0s
+  Samples:    ~120
+  Output:     /home/linux/Desktop/cacheoptimate/data/compilation_20260208_115807.csv
+=======================================================
+
+Collecting... (Ctrl+C to stop early)
+
+  [  10 samples] CPU: 40°C (4%/7%/4%/4%) MEM: 30% IO: R=0 W=0 KB/s [111s left]
+  [  20 samples] CPU: 40°C (8%/16%/14%/5%) MEM: 30% IO: R=0 W=124 KB/s [101s left]
+  [  30 samples] CPU: 44°C (29%/33%/33%/30%) MEM: 32% IO: R=333 W=194 KB/s [91s left]
+  [  40 samples] CPU: 41°C (6%/4%/8%/2%) MEM: 31% IO: R=0 W=219 KB/s [81s left]
+  [  50 samples] CPU: 42°C (3%/4%/3%/6%) MEM: 31% IO: R=0 W=0 KB/s [71s left]
+^C
+  Collection stopped by user.
+
+  Done! Collected 53 samples in 52.5s
+  Saved to: /home/linux/Desktop/cacheoptimate/data/compilation_20260208_115807.csv
+  File size: 7.1 KB
+                                                                                        
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ python3 host/collect_metrics.py --duration 120 --label io_heavy
+=======================================================
+  CacheOptimate - System Metrics Collector
+=======================================================
+  Label:      io_heavy
+  Duration:   120s
+  Interval:   1.0s
+  Samples:    ~120
+  Output:     /home/linux/Desktop/cacheoptimate/data/io_heavy_20260208_115921.csv
+=======================================================
+
+Collecting... (Ctrl+C to stop early)
+
+  [  10 samples] CPU: 46°C (54%/65%/63%/66%) MEM: 33% IO: R=44 W=218 KB/s [111s left]
+  [  20 samples] CPU: 58°C (3%/45%/3%/1%) MEM: 36% IO: R=0 W=0 KB/s [101s left]
+  [  30 samples] CPU: 50°C (26%/30%/29%/23%) MEM: 36% IO: R=552 W=207 KB/s [91s left]
+^C
+  Collection stopped by user.
+
+  Done! Collected 32 samples in 31.2s
+  Saved to: /home/linux/Desktop/cacheoptimate/data/io_heavy_20260208_115921.csv
+  File size: 4.3 KB
+                                                                                        
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ python3 host/collect_metrics.py --duration 120 --label memory_heavy
+=======================================================
+  CacheOptimate - System Metrics Collector
+=======================================================
+  Label:      memory_heavy
+  Duration:   120s
+  Interval:   1.0s
+  Samples:    ~120
+  Output:     /home/linux/Desktop/cacheoptimate/data/memory_heavy_20260208_120017.csv
+=======================================================
+
+Collecting... (Ctrl+C to stop early)
+
+  [  10 samples] CPU: 42°C (38%/29%/33%/34%) MEM: 32% IO: R=0 W=4 KB/s [111s left]
+  [  20 samples] CPU: 39°C (7%/6%/5%/6%) MEM: 33% IO: R=0 W=0 KB/s [101s left]
+  [  30 samples] CPU: 40°C (13%/21%/15%/18%) MEM: 36% IO: R=0 W=0 KB/s [91s left]
+  [  40 samples] CPU: 42°C (20%/34%/18%/22%) MEM: 39% IO: R=0 W=0 KB/s [81s left]
+  [  50 samples] CPU: 43°C (16%/19%/17%/19%) MEM: 32% IO: R=0 W=0 KB/s [71s left]
+^C
+  Collection stopped by user.
+
+  Done! Collected 50 samples in 49.6s
+  Saved to: /home/linux/Desktop/cacheoptimate/data/memory_heavy_20260208_120017.csv
+  File size: 6.7 KB
+                                                                                        
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ ls -la data/
+total 56
+drwxrwxr-x 2 linux linux  4096 Feb  8 12:00 .
+drwxrwxr-x 9 linux linux  4096 Feb  8 11:36 ..
+-rw-rw-r-- 1 linux linux  7277 Feb  8 11:59 compilation_20260208_115807.csv
+-rw-rw-r-- 1 linux linux     0 Feb  8 10:31 .gitkeep
+-rw-rw-r-- 1 linux linux   956 Feb  8 10:49 idle_20260208_104951.csv
+-rw-rw-r-- 1 linux linux  8166 Feb  8 11:56 idle_20260208_115458.csv
+-rw-rw-r-- 1 linux linux  4386 Feb  8 11:59 io_heavy_20260208_115921.csv
+-rw-rw-r-- 1 linux linux  6869 Feb  8 12:01 memory_heavy_20260208_120017.csv
+-rw-rw-r-- 1 linux linux 11217 Feb  8 11:57 web_browsing_20260208_115623.csv
+                                                                                        
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ python3 host/dashboard.py
+Starting dashboard... (press 'q' to quit)
+Dashboard closed.
+                                                                                                   
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ python3 training/prepare_dataset.py
+=======================================================
+  CacheOptimate - Dataset Preparation
+=======================================================
+
+[1/5] Loading CSV files from /home/linux/Desktop/cacheoptimate/data
+  Loading: compilation_20260208_115807.csv
+    -> 53 rows, label='compilation'
+  Loading: idle_20260208_104951.csv
+    -> 5 rows, label='idle'
+  Loading: idle_20260208_115458.csv
+    -> 65 rows, label='idle'
+  Loading: io_heavy_20260208_115921.csv
+    -> 32 rows, label='io_heavy'
+  Loading: memory_heavy_20260208_120017.csv
+    -> 50 rows, label='memory_heavy'
+  Loading: web_browsing_20260208_115623.csv
+    -> 79 rows, label='web_browsing'
+
+[2/5] Cleaning and labeling data...
+  Processed: 284 valid rows, 0 skipped
+
+  Dataset size: 284 samples
+  Features shape: (284, 20)
+  Targets shape: (284, 3)
+
+[3/5] Normalizing features to [0, 1] range...
+  Feature ranges after normalization: [0.000, 1.000]
+  Target ranges after normalization: [0.000, 0.750]
+
+[4/5] Splitting into train/validation/test sets...
+  Training:   198 samples (70%)
+  Validation: 42 samples (15%)
+  Test:       44 samples (15%)
+
+[5/5] Saving to /home/linux/Desktop/cacheoptimate/training/processed/
+  Saved: X_train.npy, y_train.npy, X_val.npy, y_val.npy, X_test.npy, y_test.npy
+  Saved: normalization.json, dataset_info.json
+
+=======================================================
+  Dataset preparation complete!
+  Next step: python3 training/train_model.py
+=======================================================
+
+                                                                                                   
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ python3 training/train_model.py
+=======================================================
+  CacheOptimate - TinyML Model Training
+=======================================================
+
+[1/4] Loading preprocessed data from /home/linux/Desktop/cacheoptimate/training/processed/
+  Training samples:   198
+  Validation samples: 42
+  Input features:     20
+  Output targets:     3
+
+[2/4] Building model architecture...
+/home/linux/Desktop/cacheoptimate/myenv/lib/python3.13/site-packages/keras/src/layers/core/dense.py:106: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+2026-02-08 12:03:21.657621: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+Model: "cacheoptimate_model"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┓
+┃ Layer (type)                         ┃ Output Shape                ┃         Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━┩
+│ hidden_1 (Dense)                     │ (None, 32)                  │             672 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ hidden_2 (Dense)                     │ (None, 16)                  │             528 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ output (Dense)                       │ (None, 3)                   │              51 │
+└──────────────────────────────────────┴─────────────────────────────┴─────────────────┘
+ Total params: 1,251 (4.89 KB)
+ Trainable params: 1,251 (4.89 KB)
+ Non-trainable params: 0 (0.00 B)
+
+  Total parameters: 1,251
+  Estimated model size (float32): 4.9 KB
+  Estimated model size (int8 quantized): 1.2 KB
+
+[3/4] Compiling model...
+  Optimizer: Adam (lr=0.001)
+  Loss: Mean Squared Error (MSE)
+  Metrics: Mean Absolute Error (MAE)
+
+[4/4] Training for up to 100 epochs (early stopping enabled)...
+  Batch size: 32
+
+Epoch 1/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 1s 41ms/step - loss: 0.1913 - mae: 0.3865 - val_loss: 0.1796 - val_mae: 0.3658 - learning_rate: 0.0010
+Epoch 2/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.1443 - mae: 0.3198 - val_loss: 0.1312 - val_mae: 0.2981 - learning_rate: 0.0010
+Epoch 3/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.1004 - mae: 0.2550 - val_loss: 0.0916 - val_mae: 0.2342 - learning_rate: 0.0010
+Epoch 4/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0673 - mae: 0.1994 - val_loss: 0.0646 - val_mae: 0.1949 - learning_rate: 0.0010
+Epoch 5/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0452 - mae: 0.1622 - val_loss: 0.0489 - val_mae: 0.1678 - learning_rate: 0.0010
+Epoch 6/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0336 - mae: 0.1373 - val_loss: 0.0399 - val_mae: 0.1431 - learning_rate: 0.0010
+Epoch 7/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0273 - mae: 0.1180 - val_loss: 0.0343 - val_mae: 0.1312 - learning_rate: 0.0010
+Epoch 8/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0235 - mae: 0.1089 - val_loss: 0.0293 - val_mae: 0.1215 - learning_rate: 0.0010
+Epoch 9/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0200 - mae: 0.1028 - val_loss: 0.0256 - val_mae: 0.1141 - learning_rate: 0.0010
+Epoch 10/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0177 - mae: 0.0981 - val_loss: 0.0232 - val_mae: 0.1082 - learning_rate: 0.0010
+Epoch 11/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0162 - mae: 0.0939 - val_loss: 0.0213 - val_mae: 0.1028 - learning_rate: 0.0010
+Epoch 12/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 16ms/step - loss: 0.0148 - mae: 0.0896 - val_loss: 0.0198 - val_mae: 0.0987 - learning_rate: 0.0010
+Epoch 13/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0137 - mae: 0.0858 - val_loss: 0.0186 - val_mae: 0.0951 - learning_rate: 0.0010
+Epoch 14/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0128 - mae: 0.0824 - val_loss: 0.0175 - val_mae: 0.0909 - learning_rate: 0.0010
+Epoch 15/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0122 - mae: 0.0793 - val_loss: 0.0167 - val_mae: 0.0873 - learning_rate: 0.0010
+Epoch 16/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0115 - mae: 0.0764 - val_loss: 0.0159 - val_mae: 0.0849 - learning_rate: 0.0010
+Epoch 17/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0110 - mae: 0.0737 - val_loss: 0.0153 - val_mae: 0.0824 - learning_rate: 0.0010
+Epoch 18/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0105 - mae: 0.0715 - val_loss: 0.0149 - val_mae: 0.0809 - learning_rate: 0.0010
+Epoch 19/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 23ms/step - loss: 0.0101 - mae: 0.0697 - val_loss: 0.0146 - val_mae: 0.0797 - learning_rate: 0.0010
+Epoch 20/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 13ms/step - loss: 0.0098 - mae: 0.0677 - val_loss: 0.0141 - val_mae: 0.0772 - learning_rate: 0.0010
+Epoch 21/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 16ms/step - loss: 0.0094 - mae: 0.0659 - val_loss: 0.0138 - val_mae: 0.0757 - learning_rate: 0.0010
+Epoch 22/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0092 - mae: 0.0641 - val_loss: 0.0134 - val_mae: 0.0738 - learning_rate: 0.0010
+Epoch 23/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0090 - mae: 0.0624 - val_loss: 0.0131 - val_mae: 0.0721 - learning_rate: 0.0010
+Epoch 24/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0087 - mae: 0.0608 - val_loss: 0.0129 - val_mae: 0.0702 - learning_rate: 0.0010
+Epoch 25/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0085 - mae: 0.0595 - val_loss: 0.0126 - val_mae: 0.0683 - learning_rate: 0.0010
+Epoch 26/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0084 - mae: 0.0582 - val_loss: 0.0123 - val_mae: 0.0669 - learning_rate: 0.0010
+Epoch 27/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0082 - mae: 0.0570 - val_loss: 0.0121 - val_mae: 0.0659 - learning_rate: 0.0010
+Epoch 28/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0081 - mae: 0.0561 - val_loss: 0.0121 - val_mae: 0.0652 - learning_rate: 0.0010
+Epoch 29/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0080 - mae: 0.0552 - val_loss: 0.0117 - val_mae: 0.0638 - learning_rate: 0.0010
+Epoch 30/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0078 - mae: 0.0542 - val_loss: 0.0114 - val_mae: 0.0627 - learning_rate: 0.0010
+Epoch 31/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 21ms/step - loss: 0.0077 - mae: 0.0534 - val_loss: 0.0112 - val_mae: 0.0617 - learning_rate: 0.0010
+Epoch 32/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0076 - mae: 0.0528 - val_loss: 0.0109 - val_mae: 0.0604 - learning_rate: 0.0010
+Epoch 33/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0075 - mae: 0.0521 - val_loss: 0.0108 - val_mae: 0.0595 - learning_rate: 0.0010
+Epoch 34/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0073 - mae: 0.0511 - val_loss: 0.0107 - val_mae: 0.0592 - learning_rate: 0.0010
+Epoch 35/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 13ms/step - loss: 0.0073 - mae: 0.0508 - val_loss: 0.0106 - val_mae: 0.0593 - learning_rate: 0.0010
+Epoch 36/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 16ms/step - loss: 0.0072 - mae: 0.0501 - val_loss: 0.0105 - val_mae: 0.0590 - learning_rate: 0.0010
+Epoch 37/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0071 - mae: 0.0493 - val_loss: 0.0103 - val_mae: 0.0580 - learning_rate: 0.0010
+Epoch 38/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0071 - mae: 0.0489 - val_loss: 0.0101 - val_mae: 0.0565 - learning_rate: 0.0010
+Epoch 39/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 16ms/step - loss: 0.0069 - mae: 0.0481 - val_loss: 0.0099 - val_mae: 0.0561 - learning_rate: 0.0010
+Epoch 40/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0068 - mae: 0.0476 - val_loss: 0.0097 - val_mae: 0.0552 - learning_rate: 0.0010
+Epoch 41/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0067 - mae: 0.0470 - val_loss: 0.0096 - val_mae: 0.0552 - learning_rate: 0.0010
+Epoch 42/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0066 - mae: 0.0462 - val_loss: 0.0095 - val_mae: 0.0545 - learning_rate: 0.0010
+Epoch 43/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0066 - mae: 0.0457 - val_loss: 0.0093 - val_mae: 0.0532 - learning_rate: 0.0010
+Epoch 44/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0065 - mae: 0.0449 - val_loss: 0.0091 - val_mae: 0.0521 - learning_rate: 0.0010
+Epoch 45/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0064 - mae: 0.0450 - val_loss: 0.0091 - val_mae: 0.0540 - learning_rate: 0.0010
+Epoch 46/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0064 - mae: 0.0454 - val_loss: 0.0089 - val_mae: 0.0534 - learning_rate: 0.0010
+Epoch 47/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0062 - mae: 0.0442 - val_loss: 0.0088 - val_mae: 0.0522 - learning_rate: 0.0010
+Epoch 48/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0062 - mae: 0.0444 - val_loss: 0.0086 - val_mae: 0.0519 - learning_rate: 0.0010
+Epoch 49/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 13ms/step - loss: 0.0061 - mae: 0.0440 - val_loss: 0.0086 - val_mae: 0.0516 - learning_rate: 0.0010
+Epoch 50/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 16ms/step - loss: 0.0061 - mae: 0.0437 - val_loss: 0.0085 - val_mae: 0.0510 - learning_rate: 0.0010
+Epoch 51/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0060 - mae: 0.0430 - val_loss: 0.0084 - val_mae: 0.0506 - learning_rate: 0.0010
+Epoch 52/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - loss: 0.0059 - mae: 0.0426 - val_loss: 0.0084 - val_mae: 0.0508 - learning_rate: 0.0010
+Epoch 53/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0059 - mae: 0.0425 - val_loss: 0.0085 - val_mae: 0.0514 - learning_rate: 0.0010
+Epoch 54/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0060 - mae: 0.0428 - val_loss: 0.0084 - val_mae: 0.0513 - learning_rate: 0.0010
+Epoch 55/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 16ms/step - loss: 0.0059 - mae: 0.0425 - val_loss: 0.0084 - val_mae: 0.0502 - learning_rate: 0.0010
+Epoch 56/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0059 - mae: 0.0420 - val_loss: 0.0083 - val_mae: 0.0503 - learning_rate: 0.0010
+Epoch 57/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0057 - mae: 0.0413 - val_loss: 0.0083 - val_mae: 0.0498 - learning_rate: 0.0010
+Epoch 58/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0057 - mae: 0.0413 - val_loss: 0.0082 - val_mae: 0.0501 - learning_rate: 0.0010
+Epoch 59/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0056 - mae: 0.0412 - val_loss: 0.0081 - val_mae: 0.0496 - learning_rate: 0.0010
+Epoch 60/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0056 - mae: 0.0410 - val_loss: 0.0081 - val_mae: 0.0495 - learning_rate: 0.0010
+Epoch 61/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0055 - mae: 0.0405 - val_loss: 0.0080 - val_mae: 0.0489 - learning_rate: 0.0010
+Epoch 62/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0055 - mae: 0.0401 - val_loss: 0.0080 - val_mae: 0.0484 - learning_rate: 0.0010
+Epoch 63/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0055 - mae: 0.0397 - val_loss: 0.0080 - val_mae: 0.0480 - learning_rate: 0.0010
+Epoch 64/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0055 - mae: 0.0401 - val_loss: 0.0081 - val_mae: 0.0488 - learning_rate: 0.0010
+Epoch 65/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0055 - mae: 0.0397 - val_loss: 0.0079 - val_mae: 0.0486 - learning_rate: 0.0010
+Epoch 66/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0054 - mae: 0.0393 - val_loss: 0.0078 - val_mae: 0.0483 - learning_rate: 0.0010
+Epoch 67/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0054 - mae: 0.0392 - val_loss: 0.0077 - val_mae: 0.0474 - learning_rate: 0.0010
+Epoch 68/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0053 - mae: 0.0387 - val_loss: 0.0078 - val_mae: 0.0470 - learning_rate: 0.0010
+Epoch 69/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0053 - mae: 0.0382 - val_loss: 0.0077 - val_mae: 0.0461 - learning_rate: 0.0010
+Epoch 70/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0053 - mae: 0.0377 - val_loss: 0.0076 - val_mae: 0.0457 - learning_rate: 0.0010
+Epoch 71/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0052 - mae: 0.0376 - val_loss: 0.0076 - val_mae: 0.0458 - learning_rate: 0.0010
+Epoch 72/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0052 - mae: 0.0374 - val_loss: 0.0076 - val_mae: 0.0464 - learning_rate: 0.0010
+Epoch 73/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0053 - mae: 0.0381 - val_loss: 0.0077 - val_mae: 0.0471 - learning_rate: 0.0010
+Epoch 74/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0052 - mae: 0.0378 - val_loss: 0.0076 - val_mae: 0.0463 - learning_rate: 0.0010
+Epoch 75/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0051 - mae: 0.0371 - val_loss: 0.0074 - val_mae: 0.0456 - learning_rate: 0.0010
+Epoch 76/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0051 - mae: 0.0368 - val_loss: 0.0073 - val_mae: 0.0448 - learning_rate: 0.0010
+Epoch 77/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0053 - mae: 0.0386 - val_loss: 0.0075 - val_mae: 0.0467 - learning_rate: 0.0010
+Epoch 78/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0051 - mae: 0.0379 - val_loss: 0.0074 - val_mae: 0.0465 - learning_rate: 0.0010
+Epoch 79/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0052 - mae: 0.0377 - val_loss: 0.0072 - val_mae: 0.0427 - learning_rate: 0.0010
+Epoch 80/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0051 - mae: 0.0372 - val_loss: 0.0071 - val_mae: 0.0439 - learning_rate: 0.0010
+Epoch 81/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 19ms/step - loss: 0.0050 - mae: 0.0367 - val_loss: 0.0070 - val_mae: 0.0438 - learning_rate: 0.0010
+Epoch 82/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 17ms/step - loss: 0.0050 - mae: 0.0363 - val_loss: 0.0071 - val_mae: 0.0447 - learning_rate: 0.0010
+Epoch 83/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 28ms/step - loss: 0.0049 - mae: 0.0359 - val_loss: 0.0071 - val_mae: 0.0433 - learning_rate: 0.0010
+Epoch 84/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 19ms/step - loss: 0.0049 - mae: 0.0354 - val_loss: 0.0071 - val_mae: 0.0423 - learning_rate: 0.0010
+Epoch 85/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0049 - mae: 0.0351 - val_loss: 0.0070 - val_mae: 0.0432 - learning_rate: 0.0010
+Epoch 86/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 15ms/step - loss: 0.0048 - mae: 0.0351 - val_loss: 0.0069 - val_mae: 0.0436 - learning_rate: 0.0010
+Epoch 87/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 17ms/step - loss: 0.0048 - mae: 0.0352 - val_loss: 0.0070 - val_mae: 0.0434 - learning_rate: 0.0010
+Epoch 88/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 16ms/step - loss: 0.0048 - mae: 0.0349 - val_loss: 0.0069 - val_mae: 0.0427 - learning_rate: 0.0010
+Epoch 89/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0048 - mae: 0.0347 - val_loss: 0.0070 - val_mae: 0.0425 - learning_rate: 0.0010
+Epoch 90/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 18ms/step - loss: 0.0048 - mae: 0.0347 - val_loss: 0.0070 - val_mae: 0.0423 - learning_rate: 0.0010
+Epoch 91/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - loss: 0.0050 - mae: 0.0362 - val_loss: 0.0072 - val_mae: 0.0445 - learning_rate: 0.0010
+Epoch 92/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 13ms/step - loss: 0.0048 - mae: 0.0351 - val_loss: 0.0071 - val_mae: 0.0435 - learning_rate: 0.0010
+Epoch 93/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 18ms/step - loss: 0.0047 - mae: 0.0345 - val_loss: 0.0070 - val_mae: 0.0419 - learning_rate: 0.0010
+Epoch 94/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 16ms/step - loss: 0.0047 - mae: 0.0347 - val_loss: 0.0070 - val_mae: 0.0424 - learning_rate: 0.0010
+Epoch 95/100
+1/7 ━━━━━━━━━━━━━━━━━━━━ 0s 28ms/step - loss: 0.0052 - mae: 0.0380
+Epoch 95: ReduceLROnPlateau reducing learning rate to 0.0005000000237487257.
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 19ms/step - loss: 0.0047 - mae: 0.0342 - val_loss: 0.0071 - val_mae: 0.0431 - learning_rate: 0.0010
+Epoch 96/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 16ms/step - loss: 0.0047 - mae: 0.0343 - val_loss: 0.0071 - val_mae: 0.0436 - learning_rate: 5.0000e-04
+Epoch 97/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 27ms/step - loss: 0.0047 - mae: 0.0345 - val_loss: 0.0070 - val_mae: 0.0426 - learning_rate: 5.0000e-04
+Epoch 98/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 19ms/step - loss: 0.0046 - mae: 0.0338 - val_loss: 0.0069 - val_mae: 0.0418 - learning_rate: 5.0000e-04
+Epoch 99/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 19ms/step - loss: 0.0046 - mae: 0.0338 - val_loss: 0.0069 - val_mae: 0.0424 - learning_rate: 5.0000e-04
+Epoch 100/100
+7/7 ━━━━━━━━━━━━━━━━━━━━ 0s 17ms/step - loss: 0.0046 - mae: 0.0342 - val_loss: 0.0069 - val_mae: 0.0416 - learning_rate: 5.0000e-04
+Restoring model weights from the end of the best epoch: 88.
+
+  Model saved to: /home/linux/Desktop/cacheoptimate/training/models/cacheoptimate_model.keras
+  Training history saved to: /home/linux/Desktop/cacheoptimate/training/models/training_history.json
+
+  Training Summary:
+    Epochs trained:      100
+    Best epoch:          88
+    Best val loss (MSE): 0.006862
+    Best val MAE:        0.042731
+    Final train loss:    0.004642
+
+=======================================================
+  Training complete!
+  Next step: python3 training/convert_to_tflite.py
+=======================================================
+
+                                                                                                   
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ python3 training/evaluate_model.py --plot
+
+[1/3] Loading model and test data...
+2026-02-08 12:03:51.589143: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+  Test samples: 44
+
+[2/3] Running predictions...
+
+[3/3] Computing evaluation metrics...
+
+============================================================
+  CacheOptimate - Model Evaluation Report
+============================================================
+
+  Model: cacheoptimate_model.keras
+  Size:  40,532 bytes (39.6 KB)
+
+  Target                         MAE     RMSE       R²   Real MAE
+  ------------------------- -------- -------- -------- ----------
+  Swappiness (0-100)          0.0202   0.0286  -0.8846       2.0  [POOR]
+  Cache Pressure (10-500)     0.0154   0.0296  -3.8148       7.6  [POOR]
+  Governor (0-4)              0.1048   0.1445   0.6476       0.4  [OK]
+
+  Average R²: -1.3506
+  Assessment: Model needs IMPROVEMENT.
+  Suggestions:
+    - Collect more diverse training data
+    - Increase model capacity (larger hidden layers)
+    - Check data quality (run prepare_dataset.py again)
+
+  Estimated Inference Time:
+    Desktop (Python):    ~1ms
+    ESP32 (TFLite int8): ~5-20ms
+    Collection interval: 1000-2000ms
+    -> Inference overhead is negligible (<1% of cycle time)
+
+  Scatter plot saved to: /home/linux/Desktop/cacheoptimate/training/models/evaluation_scatter.png
+
+  Report saved to: /home/linux/Desktop/cacheoptimate/training/models/evaluation_report.json
+
+============================================================
+  Evaluation complete!
+============================================================
+
+                                                                                                   
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ python3 training/convert_to_tflite.py
+=======================================================
+  CacheOptimate - TFLite Conversion & Export
+=======================================================
+
+[1/3] Loading trained model from /home/linux/Desktop/cacheoptimate/training/models/cacheoptimate_model.keras
+2026-02-08 12:04:30.998186: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+
+[2/3] Configuring int8 quantization...
+
+[3/3] Converting model...
+Saved artifact at '/tmp/tmpo1_kk0qa'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 20), dtype=tf.float32, name='input_layer')
+Output Type:
+  TensorSpec(shape=(None, 3), dtype=tf.float32, name=None)
+Captures:
+  140699149027664: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  140699149028624: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  140699149027856: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  140699149029392: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  140699149028240: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  140699149030352: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/home/linux/Desktop/cacheoptimate/myenv/lib/python3.13/site-packages/tensorflow/lite/python/convert.py:863: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1770552271.461969    8896 tf_tfl_flatbuffer_helpers.cc:364] Ignored output_format.
+W0000 00:00:1770552271.462007    8896 tf_tfl_flatbuffer_helpers.cc:367] Ignored drop_control_dependency.
+I0000 00:00:1770552271.468506    8896 mlir_graph_optimization_pass.cc:437] MLIR V1 optimization pass is not enabled
+fully_quantize: 0, inference_type: 6, input_inference_type: UINT8, output_inference_type: UINT8
+  Conversion successful!
+  TFLite model size: 5,200 bytes (5.1 KB)
+  Saved: /home/linux/Desktop/cacheoptimate/training/models/cacheoptimate_quantized.tflite
+
+  Exporting C header to: /home/linux/Desktop/cacheoptimate/firmware/step3_tinyml_optimizer/model_data.h
+  C header written: 5,200 bytes as model_data[]
+
+  Exporting C header to: /home/linux/Desktop/cacheoptimate/training/models/model_data.h
+  C header written: 5,200 bytes as model_data[]
+
+  Verifying TFLite model...
+/home/linux/Desktop/cacheoptimate/myenv/lib/python3.13/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+  Input shape:  [ 1 20]  dtype: <class 'numpy.uint8'>
+  Output shape: [1 3]  dtype: <class 'numpy.uint8'>
+  Test MAE (normalized): 0.0421
+  Sample predictions vs actuals:
+    Sample 0: pred=[0.5748418  0.18040247 0.2690749 ], actual=[0.6        0.18367347 0.25      ]
+    Sample 1: pred=[0.6054185 0.1987485 0.2782479], actual=[0.6        0.18367347 0.25      ]
+    Sample 2: pred=[0.58401483 0.16205646 0.22015218], actual=[0.6        0.18367347 0.25      ]
+
+  Size Comparison:
+    Keras model:      40,532 bytes (39.6 KB)
+    TFLite model:      5,200 bytes (5.1 KB)
+    Compression:    7.8x smaller
+    Quantized:      Yes (int8)
+
+=======================================================
+  Conversion complete!
+  C header exported to: firmware/step3_tinyml_optimizer/model_data.h
+  Next: Flash step3 firmware to ESP32
+=======================================================
+
+                                                                                                   
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ arduino-cli compile --fqbn esp32:esp32:esp32 firmware/step3_tinyml_optimizer/
+Sketch uses 596967 bytes (45%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 37144 bytes (11%) of dynamic memory, leaving 290536 bytes for local variables. Maximum is 327680 bytes.
+                                                                                                   
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ python3 host/verify_esp32.py
+==================================================
+  CacheOptimate - ESP32 Connection Verifier
+==================================================
+Scanning for ESP32...
+  Found: /dev/ttyUSB0 (CP2102 USB to UART Bridge Controller - CP2102 USB to UART Bridge Controller)
+
+Connecting to /dev/ttyUSB0 at 115200 baud...
+
+[Phase 1] Waiting for ESP32 boot message...
+  (ESP32 resets when serial port opens - this is normal)
+  WARNING: No HELLO received. Is step1_hello_esp32 flashed?
+  Continuing anyway to test PING/PONG...
+
+[Phase 2] Testing bidirectional communication (5 pings)...
+  PING 1/5: PONG received in 4.8ms
+  PING 2/5: PONG received in 3.8ms
+  PING 3/5: PONG received in 11.7ms
+  PING 4/5: PONG received in 7.7ms
+  PING 5/5: PONG received in 11.8ms
+
+[Phase 3] Requesting ESP32 status...
+  ← ESP32: {"status":"error","error":"InvalidInput","raw_length":6}
+
+==================================================
+  Connection Test Results
+==================================================
+  Port:           /dev/ttyUSB0
+  Baud Rate:      115200
+  Boot Message:   NO
+  HELLO Messages: NO
+  PING/PONG:      5/5 successful
+  Avg Latency:    8.0ms
+  Min Latency:    3.8ms
+  Max Latency:    11.8ms
+
+  RESULT: ALL TESTS PASSED - ESP32 communication is working!
+  You're ready for Step 2.
+
+  Serial port closed.
+                                                                                                   
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ python3 host/serial_bridge.py --port /dev/ttyUSB0             
+=======================================================
+  CacheOptimate - Serial Bridge
+=======================================================
+Opening serial port /dev/ttyUSB0 at 115200 baud...
+
+Waiting for ESP32 to boot...
+
+Bridge active! Sending metrics every 2.0s
+Apply optimizations: NO
+Press Ctrl+C to stop.
+
+[   1]  CPU:43°C  (18%/18%/14%/17%)  MEM:34%  IO:R0/W115  ESP32:ok(546us)  [45ms]
+[   2]  CPU:40°C  (2%/7%/5%/6%)  MEM:34%  IO:R0/W58  ESP32:ok(618us)  [48ms]
+[   3]  CPU:41°C  (12%/14%/14%/14%)  MEM:34%  IO:R0/W56  ESP32:ok(622us)  [46ms]
+[   4]  CPU:40°C  (2%/5%/3%/4%)  MEM:34%  IO:R0/W56  ESP32:ok(618us)  [45ms]
+[   5]  CPU:42°C  (8%/11%/24%/8%)  MEM:34%  IO:R0/W56  ESP32:ok(620us)  [44ms]
+[   6]  CPU:41°C  (4%/5%/4%/4%)  MEM:34%  IO:R0/W128  ESP32:ok(624us)  [43ms]
+[   7]  CPU:40°C  (9%/8%/9%/10%)  MEM:34%  IO:R0/W56  ESP32:ok(624us)  [47ms]
+[   8]  CPU:43°C  (11%/8%/10%/10%)  MEM:34%  IO:R0/W56  ESP32:ok(622us)  [47ms]
+[   9]  CPU:40°C  (8%/12%/6%/9%)  MEM:34%  IO:R0/W56  ESP32:ok(627us)  [48ms]
+[  10]  CPU:40°C  (10%/7%/10%/10%)  MEM:33%  IO:R0/W56  ESP32:ok(619us)  [48ms]
+[  11]  CPU:40°C  (6%/8%/5%/4%)  MEM:33%  IO:R0/W56  ESP32:ok(619us)  [43ms]
+[  12]  CPU:40°C  (13%/12%/12%/10%)  MEM:33%  IO:R0/W56  ESP32:ok(619us)  [46ms]
+[  13]  CPU:40°C  (24%/22%/21%/21%)  MEM:34%  IO:R0/W56  ESP32:ok(627us)  [46ms]
+[  14]  CPU:42°C  (13%/22%/17%/15%)  MEM:34%  IO:R0/W56  ESP32:ok(625us)  [47ms]
+[  15]  CPU:40°C  (9%/3%/5%/6%)  MEM:34%  IO:R0/W58  ESP32:ok(619us)  [49ms]
+[  16]  CPU:40°C  (8%/5%/8%/11%)  MEM:34%  IO:R0/W80  ESP32:ok(624us)  [46ms]
+[  17]  CPU:41°C  (31%/32%/38%/39%)  MEM:34%  IO:R44/W62  ESP32:ok(623us)  [48ms]
+[  18]  CPU:42°C  (13%/13%/16%/16%)  MEM:34%  IO:R0/W58  ESP32:ok(625us)  [46ms]
+^C
+
+Bridge stopped by user.
+Completed 18 cycles.
+                                                                                                   
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ python3 host/serial_bridge.py --port /dev/ttyUSB0 --apply
+=======================================================
+  CacheOptimate - Serial Bridge
+=======================================================
+Opening serial port /dev/ttyUSB0 at 115200 baud...
+
+Waiting for ESP32 to boot...
+
+Bridge active! Sending metrics every 2.0s
+Apply optimizations: YES
+Press Ctrl+C to stop.
+
+[   1]  CPU:40°C  (4%/7%/4%/4%)  MEM:34%  IO:R0/W104  ESP32:ok(625us)  [47ms]
+[   2]  CPU:40°C  (5%/4%/4%/5%)  MEM:34%  IO:R0/W106  ESP32:ok(618us)  [43ms]
+[   3]  CPU:39°C  (3%/4%/6%/3%)  MEM:34%  IO:R0/W66  ESP32:ok(621us)  [48ms]
+[   4]  CPU:40°C  (14%/16%/18%/17%)  MEM:34%  IO:R0/W52  ESP32:ok(626us)  [49ms]
+[   5]  CPU:40°C  (12%/7%/14%/10%)  MEM:34%  IO:R0/W52  ESP32:ok(627us)  [44ms]
+[   6]  CPU:53°C  (26%/33%/33%/29%)  MEM:34%  IO:R0/W52  ESP32:ok(620us)  [46ms]
+[   7]  CPU:46°C  (16%/14%/17%/17%)  MEM:34%  IO:R0/W52  ESP32:ok(625us)  [47ms]
+[   8]  CPU:41°C  (15%/19%/27%/23%)  MEM:34%  IO:R0/W52  ESP32:ok(619us)  [43ms]
+[   9]  CPU:41°C  (12%/20%/11%/13%)  MEM:34%  IO:R0/W68  ESP32:ok(628us)  [50ms]
+[  10]  CPU:41°C  (24%/24%/21%/26%)  MEM:34%  IO:R0/W52  ESP32:ok(619us)  [44ms]
+[  11]  CPU:41°C  (13%/18%/14%/22%)  MEM:34%  IO:R0/W52  ESP32:ok(628us)  [49ms]
+[  12]  CPU:46°C  (12%/10%/13%/13%)  MEM:34%  IO:R0/W52  ESP32:ok(624us)  [45ms]
+[  13]  CPU:42°C  (19%/20%/20%/21%)  MEM:34%  IO:R0/W52  ESP32:ok(621us)  [47ms]
+^C
+
+Bridge stopped by user.
+Completed 13 cycles.
+                                                                                                   
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ python3 host/serial_bridge.py --port /dev/ttyUSB0 --apply --log session.jsonl
+=======================================================
+  CacheOptimate - Serial Bridge
+=======================================================
+Opening serial port /dev/ttyUSB0 at 115200 baud...
+Logging session to: session.jsonl
+
+Waiting for ESP32 to boot...
+
+Bridge active! Sending metrics every 2.0s
+Apply optimizations: YES
+Press Ctrl+C to stop.
+
+[   1]  CPU:40°C  (8%/5%/7%/3%)  MEM:34%  IO:R0/W104  ESP32:ok(619us)  [46ms]
+[   2]  CPU:40°C  (10%/10%/9%/19%)  MEM:34%  IO:R0/W52  ESP32:ok(625us)  [43ms]
+[   3]  CPU:40°C  (9%/13%/9%/10%)  MEM:34%  IO:R0/W52  ESP32:ok(620us)  [46ms]
+[   4]  CPU:39°C  (4%/4%/5%/8%)  MEM:34%  IO:R0/W72  ESP32:ok(624us)  [46ms]
+[   5]  CPU:40°C  (9%/7%/16%/9%)  MEM:34%  IO:R0/W114  ESP32:ok(627us)  [46ms]
+[   6]  CPU:39°C  (7%/9%/6%/6%)  MEM:34%  IO:R0/W50  ESP32:ok(624us)  [45ms]
+[   7]  CPU:43°C  (20%/17%/16%/20%)  MEM:34%  IO:R0/W50  ESP32:ok(626us)  [46ms]
+[   8]  CPU:40°C  (9%/20%/9%/9%)  MEM:34%  IO:R0/W50  ESP32:ok(623us)  [45ms]
+[   9]  CPU:39°C  (10%/23%/12%/10%)  MEM:34%  IO:R0/W60  ESP32:ok(627us)  [46ms]
+^C
+
+Bridge stopped by user.
+Completed 9 cycles.
+                                                                                                   
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ python3 benchmark/run_benchmarks.py
+=================================================================
+  CacheOptimate - Performance Benchmark
+=================================================================
+  Workloads:  cpu, memory, io, mixed, context_switch
+  Duration:   15.0s per test
+  Iterations: 3 per workload
+  Est. total: ~450s (7.5 min)
+
+=================================================================
+  PHASE 1: BASELINE (current parameters)
+=================================================================
+  Current: swappiness=60, cache_pressure=100, governor=schedutil
+
+  --- Benchmarking: cpu (3 iterations) ---
+    Iteration 1/3...   Running CPU workload for 15.0s...
+17.3 MFLOPS
+    Iteration 2/3...   Running CPU workload for 15.0s...
+16.3 MFLOPS
+    Iteration 3/3...   Running CPU workload for 15.0s...
+15.4 MFLOPS
+    Median: 16.3 MFLOPS (range: 15.4 - 17.3)
+
+  --- Benchmarking: memory (3 iterations) ---
+    Iteration 1/3...   Running memory workload for 15.0s...
+1.1 M acc/s
+    Iteration 2/3...   Running memory workload for 15.0s...
+1.2 M acc/s
+    Iteration 3/3...   Running memory workload for 15.0s...
+1.3 M acc/s
+    Median: 1.2 M acc/s (range: 1.1 - 1.3)
+
+  --- Benchmarking: io (3 iterations) ---
+    Iteration 1/3...   Running I/O workload for 15.0s...
+^CTraceback (most recent call last):
+  File "/home/linux/Desktop/cacheoptimate/benchmark/run_benchmarks.py", line 416, in <module>
+    main()
+    ~~~~^^
+  File "/home/linux/Desktop/cacheoptimate/benchmark/run_benchmarks.py", line 366, in main
+    baseline_results = run_benchmark_suite(workload_names, args.duration,
+                                           args.iterations)
+  File "/home/linux/Desktop/cacheoptimate/benchmark/run_benchmarks.py", line 151, in run_benchmark_suite
+    result = run_workload(name, duration)
+  File "/home/linux/Desktop/cacheoptimate/benchmark/workloads.py", line 373, in run_workload
+    return WORKLOADS[name](duration)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/linux/Desktop/cacheoptimate/benchmark/workloads.py", line 195, in workload_io
+    filepath = os.path.join(tmpdir, f"bench_{file_count}.dat")
+  File "<frozen posixpath>", line 72, in join
+KeyboardInterrupt
+
+                                                                                                   
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ python3 benchmark/run_benchmarks.py --quick
+=================================================================
+  CacheOptimate - Performance Benchmark
+=================================================================
+  Workloads:  cpu, memory, io, mixed, context_switch
+  Duration:   5.0s per test
+  Iterations: 2 per workload
+  Est. total: ~100s (1.7 min)
+
+=================================================================
+  PHASE 1: BASELINE (current parameters)
+=================================================================
+  Current: swappiness=60, cache_pressure=100, governor=schedutil
+
+  --- Benchmarking: cpu (2 iterations) ---
+    Iteration 1/2...   Running CPU workload for 5.0s...
+18.0 MFLOPS
+    Iteration 2/2...   Running CPU workload for 5.0s...
+18.4 MFLOPS
+    Median: 18.4 MFLOPS (range: 18.0 - 18.4)
+
+  --- Benchmarking: memory (2 iterations) ---
+    Iteration 1/2...   Running memory workload for 5.0s...
+1.3 M acc/s
+    Iteration 2/2...   Running memory workload for 5.0s...
+1.2 M acc/s
+    Median: 1.3 M acc/s (range: 1.2 - 1.3)
+
+  --- Benchmarking: io (2 iterations) ---
+    Iteration 1/2...   Running I/O workload for 5.0s...
+1205.7 MB/s
+    Iteration 2/2...   Running I/O workload for 5.0s...
+1204.7 MB/s
+    Median: 1205.7 MB/s (range: 1204.7 - 1205.7)
+
+  --- Benchmarking: mixed (2 iterations) ---
+    Iteration 1/2...   Running mixed workload for 5.0s...
+617.3 ops/s
+    Iteration 2/2...   Running mixed workload for 5.0s...
+716.6 ops/s
+    Median: 716.6 ops/s (range: 617.3 - 716.6)
+
+  --- Benchmarking: context_switch (2 iterations) ---
+    Iteration 1/2...   Running context switch workload for 5.0s...
+36001.1 switches/s
+    Iteration 2/2...   Running context switch workload for 5.0s...
+36152.6 switches/s
+    Median: 36152.6 switches/s (range: 36001.1 - 36152.6)
+
+=================================================================
+  PHASE 2: OPTIMIZED (applying tuned parameters)
+=================================================================
+  Setting: swappiness=30, cache_pressure=80, governor=performance
+  Parameters applied successfully.
+  Waiting 3s for system to settle...
+
+  --- Benchmarking: cpu (2 iterations) ---
+    Iteration 1/2...   Running CPU workload for 5.0s...
+18.2 MFLOPS
+    Iteration 2/2...   Running CPU workload for 5.0s...
+18.1 MFLOPS
+    Median: 18.2 MFLOPS (range: 18.1 - 18.2)
+
+  --- Benchmarking: memory (2 iterations) ---
+    Iteration 1/2...   Running memory workload for 5.0s...
+1.3 M acc/s
+    Iteration 2/2...   Running memory workload for 5.0s...
+1.3 M acc/s
+    Median: 1.3 M acc/s (range: 1.3 - 1.3)
+
+  --- Benchmarking: io (2 iterations) ---
+    Iteration 1/2...   Running I/O workload for 5.0s...
+1177.1 MB/s
+    Iteration 2/2...   Running I/O workload for 5.0s...
+1186.4 MB/s
+    Median: 1186.4 MB/s (range: 1177.1 - 1186.4)
+
+  --- Benchmarking: mixed (2 iterations) ---
+    Iteration 1/2...   Running mixed workload for 5.0s...
+783.6 ops/s
+    Iteration 2/2...   Running mixed workload for 5.0s...
+768.8 ops/s
+    Median: 783.6 ops/s (range: 768.8 - 783.6)
+
+  --- Benchmarking: context_switch (2 iterations) ---
+    Iteration 1/2...   Running context switch workload for 5.0s...
+36086.8 switches/s
+    Iteration 2/2...   Running context switch workload for 5.0s...
+36019.9 switches/s
+    Median: 36086.8 switches/s (range: 36019.9 - 36086.8)
+
+=================================================================
+  PHASE 3: RESTORING original parameters
+=================================================================
+  Original parameters restored.
+
+  Report saved to: /home/linux/Desktop/cacheoptimate/benchmark/results/benchmark_20260208_121154.txt
+  Detailed data:   /home/linux/Desktop/cacheoptimate/benchmark/results/benchmark_20260208_121154.json
+
+=================================================================
+  CacheOptimate - Benchmark Report
+=================================================================
+  Date: 2026-02-08 12:11:54
+
+  BASELINE Parameters:
+    vm.swappiness        = 60
+    vm.vfs_cache_pressure = 100
+    CPU governor         = schedutil
+
+  OPTIMIZED Parameters:
+    vm.swappiness        = 30
+    vm.vfs_cache_pressure = 80
+    CPU governor         = performance
+
+-----------------------------------------------------------------
+  Workload           Baseline  Optimized   Change Assessment
+-----------------------------------------------------------------
+  cpu                  18.4MFLOPS     18.2MFLOPS   -1.2%  Marginal regression
+  memory                1.3M acc/s      1.3M acc/s   -0.0%  No meaningful change
+  io                 1205.7MB/s   1186.4MB/s   -1.6%  Marginal regression
+  mixed               716.6ops/s    783.6ops/s +   9.4%  Moderate improvement
+  context_switch    36152.6switches/s  36086.8switches/s   -0.2%  No meaningful change
+-----------------------------------------------------------------
+  Average change: +1.3%
+
+  NOTE: These results are specific to this system and workload mix.
+  Real-world improvements depend on your actual usage patterns.
+  Expect 5-15% improvement for I/O-heavy and memory-heavy tasks,
+  and minimal change for pure CPU-bound workloads.
+=================================================================
+                                                                                                   
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ python3 host/apply_optimizations.py --show
+==================================================
+  CacheOptimate - Apply Optimizations
+==================================================
+
+  Current configuration:
+    vm.swappiness        = 60
+    vm.vfs_cache_pressure = 100
+    CPU governor         = schedutil
+                                                                                                   
+┌──(myenv)─(linux㉿kali)-[~/Desktop/cacheoptimate]
+└─$ 
