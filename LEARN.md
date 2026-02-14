@@ -50,7 +50,7 @@ automation.
 
 ### What we actually achieved
 
-On our test system (Intel i5-5200U, 7.7GB RAM, Kali Linux), tuning kernel
+On our test system , tuning kernel
 parameters gave us:
 
 | Workload | Change | What it means |
@@ -103,7 +103,7 @@ virtual files every second to build a snapshot of system health.
 
 ### How CPU scheduling works
 
-Your CPU has 4 cores, but you're running hundreds of processes. The
+Your CPU has cores, but you're running hundreds of processes. The
 **scheduler** is the kernel component that decides which process runs on
 which core, and for how long.
 
@@ -132,7 +132,7 @@ Total RAM: 7.7 GB
 ├── Page cache: Files read from disk, kept in RAM for speed (~3.5 GB)
 ├── Kernel memory: OS overhead (~0.5 GB)
 ├── Available: Free + easily reclaimable cache (~3.2 GB)
-└── Swap: Overflow area on disk (6.2 GB available, 0% used)
+└── Swap: Overflow area on disk 
 ```
 
 **Page cache** is the key concept here. When you read a file from disk,
